@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page">
+
+  <!-- MENU SECTION -->
+  <section class="menu">
+    <div class="menu__header">
+      <div class="menu__title">
+        <p class="menu__subtitle">Special Dishes</p>
+        <h2 class="menu__heading">
+          Standout Dishes <br /> From Our Menu
+        </h2>
+      </div>
+
+      <div class="menu__controls">
+        <button class="menu__btn menu__btn--prev">‹</button>
+        <button class="menu__btn menu__btn--next">›</button>
+      </div>
+    </div>
+
+    <div class="menu__cards">
+      <!-- CARD -->
+      <div class="dish-card">
+        <span class="dish-card__favorite">♥</span>
+
+        <img class="dish-card__image"
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+          alt="Fattoush Salad"
+        />
+
+        <h3 class="dish-card__title">Fattoush salad</h3>
+        <p class="dish-card__desc">Description of the item</p>
+
+        <div class="dish-card__footer">
+          <span class="dish-card__price">$24.00</span>
+          <span class="dish-card__rating">★ 4.9</span>
+        </div>
+      </div>
+
+      <div class="dish-card">
+        <span class="dish-card__favorite">♥</span>
+        <img class="dish-card__image"
+          src="https://images.unsplash.com/photo-1551218808-94e220e084d2"
+        />
+        <h3 class="dish-card__title">Vegetable salad</h3>
+        <p class="dish-card__desc">Description of the item</p>
+        <div class="dish-card__footer">
+          <span class="dish-card__price">$26.00</span>
+          <span class="dish-card__rating">★ 4.6</span>
+        </div>
+      </div>
+
+      <div class="dish-card">
+        <span class="dish-card__favorite">♥</span>
+        <img class="dish-card__image"
+          src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
+        />
+        <h3 class="dish-card__title">Egg vegi salad</h3>
+        <p class="dish-card__desc">Description of the item</p>
+        <div class="dish-card__footer">
+          <span class="dish-card__price">$23.00</span>
+          <span class="dish-card__rating">★ 4.5</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testimonials__grid">
+
+      <div class="testimonials__image-box">
+        <div class="testimonials__bg"></div>
+        <img src="./Mask group.png" class="testimonials__image" />
+        <span class="testimonials__emoji testimonials__emoji--left">😍</span>
+        <span class="testimonials__emoji testimonials__emoji--right">🍕</span>
+        <div class="testimonials__badge">Our Best Chef 😊</div>
+      </div>
+
+      <div class="testimonials__content">
+        <p class="testimonials__subtitle">Testimonials</p>
+        <h2 class="testimonials__title">
+          What Our Customers <br /> Say About Us
+        </h2>
+
+        <p class="testimonials__text">
+          “I had the pleasure of dining at Foodi last night, and I’m still raving
+          about the experience!”
+        </p>
+
+        <div class="testimonials__feedback">
+          <div class="testimonials__avatars">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <img src="https://randomuser.me/api/portraits/men/76.jpg">
+          </div>
+
+          <div>
+            <p class="testimonials__feedback-title">Customer Feedback</p>
+            <p class="testimonials__rating">★ 4.9 (18.6k Reviews)</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
